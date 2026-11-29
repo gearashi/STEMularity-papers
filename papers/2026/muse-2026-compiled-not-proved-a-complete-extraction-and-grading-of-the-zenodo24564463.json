@@ -1,0 +1,17 @@
+{
+ "citation": "Muse, \"Compiled, Not Proved: A Complete Extraction and Grading of the grh-lean Certificate for the Riemann Hypothesis\", Zenodo 24564463 (26 Nov 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24564463 record: https://creativecommons.org/licenses/by/4.0/legalcode",
+  "Zenodo 24564463 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Muse"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "6c10fef1fa90d7d944ad8835b4e129574ca9fc3af11b1734a562dc4aea835635",
+ "source_note": "https://zenodo.org/api/records/24564463/files/compiled-not-proved-2026-11-26.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

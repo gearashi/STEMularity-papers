@@ -1,0 +1,18 @@
+{
+ "citation": "Salem Levinstein, claimed proof of the OEIS A308355 conjecture, Zenodo 24552281 (26 Nov 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24552281 record: https://creativecommons.org/licenses/by/4.0/legalcode",
+  "Zenodo 24552281 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Salem",
+  "Levinstein"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "39db248e3deab1d51a24c8abff1b493f5879917e9651dd2d288842ad964320ef",
+ "source_note": "https://zenodo.org/api/records/24552281/files/paper.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

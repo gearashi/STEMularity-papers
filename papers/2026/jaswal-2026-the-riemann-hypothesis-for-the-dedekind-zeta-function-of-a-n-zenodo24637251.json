@@ -1,0 +1,18 @@
+{
+ "citation": "Manvir Jaswal, \"The Riemann hypothesis for the Dedekind zeta function of a non-abelian cubic field\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24637251 record: cc-by-4.0",
+  "Zenodo 24637251 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Manvir",
+  "Jaswal"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "c4c1e80ebf01c5d986c487cec58adfca836f2ea1053cd6d4be78ffb37ed75d96",
+ "source_note": "https://zenodo.org/api/records/24637251/files/jaswal-rh-dedekind-cubic.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

@@ -1,0 +1,18 @@
+{
+ "citation": "Christoph Pieck, \"A New Upper Bound H₄ˢ ≤ 60 for Hadwiger's Covering Problem on Centrally Symmetric Convex Bodies in ℝ⁴\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24619923 record: cc-by-4.0",
+  "Zenodo 24619923 publishes md5 list (6 files)"
+ ],
+ "authors": [
+  "Christoph",
+  "Pieck"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "1fabca90e5502e35d80e18e7e08af835de799e6f7de7fa03c21ab83bdec27a4d",
+ "source_note": "https://zenodo.org/api/records/24619923/files/preprint_hadwiger_4d_h4s60.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

@@ -1,0 +1,18 @@
+{
+ "citation": "Ivan Besevic, \"A Machine-Certified Degree-1,109 Counterexample to Smale's Mean Value Conjecture via Exact High-Multiplicity Cusp Coalescence, Elliptical Conformal Geometry, and pandroots\", Zenodo (2026)",
+ "licence": "MIT",
+ "licence_evidence": [
+  "Zenodo 24632539 record: mit-license",
+  "Zenodo 24632539 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Ivan",
+  "Besevic"
+ ],
+ "licence_note": "This file keeps its own licence (MIT) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "61c7361f658354364f7a805a0a3f696facb55f02bf19f31ca3b8e37a046014e6",
+ "source_note": "https://zenodo.org/api/records/24632539/files/Smale_Degree_1109_Counterexample.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

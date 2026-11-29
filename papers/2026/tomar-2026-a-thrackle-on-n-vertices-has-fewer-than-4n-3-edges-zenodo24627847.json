@@ -1,0 +1,19 @@
+{
+ "citation": "Tejasvi Singh Tomar, \"A thrackle on n vertices has fewer than 4n/3 edges\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24627847 record: cc-by-4.0",
+  "Zenodo 24627847 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Tejasvi",
+  "Singh",
+  "Tomar"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "f8be42b6a47555369c91673cf3bc1a93b51fc21abe8a66431e9a6bdc3d438a39",
+ "source_note": "https://zenodo.org/api/records/24627847/files/thrackle-bound.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

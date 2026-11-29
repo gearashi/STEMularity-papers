@@ -1,0 +1,18 @@
+{
+ "citation": "Sen Cao, \"A 1254/449 Universal Upper Bound for Tuza's Conjecture via Blue-Edge Conflict Dichotomy and Surviving-Triangle Opposite-Edge Elimination\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24633227 record: cc-by-4.0",
+  "Zenodo 24633227 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Sen",
+  "Cao"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "09db9c861696f6c33b513057505506c92253e04dd18ecd394ad969002d1edaf8",
+ "source_note": "https://zenodo.org/api/records/24633227/files/A1254449UniversalUpperBoundforTuzasConjecture.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

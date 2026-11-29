@@ -1,0 +1,18 @@
+{
+ "citation": "Kunihiko Takamatsu, \"The First Week of Research on the Lean Proof of the Riemann Hypothesis: A Review of Preprints, 20-26 November 2026\", Zenodo v4 (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24615896 record: cc-by-4.0",
+  "Zenodo 24615896 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Kunihiko",
+  "Takamatsu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "08aa6c8f1d49237acee06ab59d0c191434c8ba8b59d5d4c5974db921e0d27940",
+ "source_note": "https://zenodo.org/api/records/24615896/files/Takamatsu2026_LeanRH_FirstWeek_Review_v4.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

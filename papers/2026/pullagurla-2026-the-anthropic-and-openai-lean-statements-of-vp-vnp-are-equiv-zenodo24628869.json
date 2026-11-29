@@ -1,0 +1,19 @@
+{
+ "citation": "Aditya Reddy Pullagurla, \"The Anthropic and OpenAI Lean statements of VP ≠ VNP are equivalent: a kernel-checked bridge\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24628869 record: cc-by-4.0",
+  "Zenodo 24628869 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Aditya",
+  "Reddy",
+  "Pullagurla"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "900a9ed65e0292f6d422dfe600bdeedba7efae5e00d6001293354aacae918911",
+ "source_note": "https://zenodo.org/api/records/24628869/files/vp-vnp-statement-bridge.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

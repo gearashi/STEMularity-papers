@@ -1,0 +1,20 @@
+{
+ "citation": "Ronak Patel (Avon Labs), \"Lean 4 Verification of a 2^141 Counterexample to Kourovka Problems 20.75 and 20.76\", Zenodo 24609056 (27 Nov 2026)",
+ "licence": "Apache-2.0",
+ "licence_evidence": [
+  "Zenodo 24609056 record: apache2.0",
+  "Zenodo 24609056 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Ronak",
+  "Patel",
+  "Avon",
+  "Labs"
+ ],
+ "licence_note": "This file keeps its own licence (Apache-2.0) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "2e1d7144acfa0d943a142e4dbed9892aef521d55e156676f8e5590d32ced2266",
+ "source_note": "https://zenodo.org/api/records/24609056/files/Lean4-Kourovka-20-75-20-76-2026-11-27-v3.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

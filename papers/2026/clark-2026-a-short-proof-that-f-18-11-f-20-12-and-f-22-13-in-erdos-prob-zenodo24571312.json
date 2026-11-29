@@ -1,0 +1,18 @@
+{
+ "citation": "Jonathan Clark, \"A short proof that f(18)=11, f(20)=12 and f(22)=13 in Erdős Problem #757\", Zenodo 24571312 (26 Nov 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24571312 record: https://creativecommons.org/licenses/by/4.0/legalcode",
+  "Zenodo 24571312 publishes md5 list (3 files)"
+ ],
+ "authors": [
+  "Jonathan",
+  "Clark"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "f17fa3fde9b17bbd4e35d7dca9710030faff2be11697ff622be4b4c67b12c80a",
+ "source_note": "https://zenodo.org/api/records/24571312/files/Clark_Erdos757_v3.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

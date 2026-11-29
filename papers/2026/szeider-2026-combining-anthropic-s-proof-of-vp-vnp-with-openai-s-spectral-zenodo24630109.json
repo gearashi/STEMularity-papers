@@ -1,0 +1,18 @@
+{
+ "citation": "Stefan Szeider, \"Combining Anthropic's proof of VP ≠ VNP with OpenAI's spectral flats: the flat case holds, and the lower bound is quantified\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24630109 record: cc-by-4.0",
+  "Zenodo 24630109 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Stefan",
+  "Szeider"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "c67525fb8c9ab9fc6ac57e72d35d3f01880237547ac8ffa14454e39550cd5337",
+ "source_note": "https://zenodo.org/api/records/24630109/files/vpvnp_note.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

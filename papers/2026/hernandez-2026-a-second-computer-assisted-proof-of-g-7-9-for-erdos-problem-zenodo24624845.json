@@ -1,0 +1,19 @@
+{
+ "citation": "Juan Hernandez, \"A second, computer-assisted proof of g(7) = 9 for Erdős Problem #708, and g(8) = 11\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24624845 record: cc-by-4.0",
+  "Zenodo 24624845 publishes md5 list (5 files)",
+  "licence named in the file: CC BY"
+ ],
+ "authors": [
+  "Juan",
+  "Hernandez"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "d28ab33692ff63867eb28de69a89ca556f558ebc68395072eb2b6e8555ddcde7",
+ "source_note": "https://zenodo.org/api/records/24624845/files/main.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

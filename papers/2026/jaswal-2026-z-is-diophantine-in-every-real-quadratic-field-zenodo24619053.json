@@ -1,0 +1,18 @@
+{
+ "citation": "Manvir Jaswal, \"ℤ is Diophantine in every real quadratic field\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24619053 record: cc-by-4.0",
+  "Zenodo 24619053 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Manvir",
+  "Jaswal"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "faf98355b743df550e81ca72af5a8cdd58337c82f0ccb3f8e1f9e4cdeeb39190",
+ "source_note": "https://zenodo.org/api/records/24619053/files/jaswal-z-real-quadratic.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

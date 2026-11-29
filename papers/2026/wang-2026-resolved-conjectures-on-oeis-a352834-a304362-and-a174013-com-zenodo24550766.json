@@ -1,0 +1,18 @@
+{
+ "citation": "JiaZhuang Wang, \"Resolved Conjectures on OEIS A352834, A304362, and A174013: Complete Proofs and Lean 4 Formal Verification\", Zenodo 24550766 (26 Nov 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24550766 record: https://creativecommons.org/licenses/by/4.0/legalcode",
+  "Zenodo 24550766 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "JiaZhuang",
+  "Wang"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "d492ff31b1aa0addd83d373b3c673dc7750a4b403e916788be4468db63cb372c",
+ "source_note": "https://zenodo.org/api/records/24550766/files/oeis-three-proofs.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}

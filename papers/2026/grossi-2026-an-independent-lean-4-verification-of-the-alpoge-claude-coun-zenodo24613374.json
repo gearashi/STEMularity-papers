@@ -1,0 +1,20 @@
+{
+ "citation": "Pablo Nogueira Grossi, an independent Lean 4 verification of the Alpöge–Claude counterexample to the Jacobian conjecture in dimension three, Zenodo 24613374 (27 Nov 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24613374 record: cc-by-4.0",
+  "Zenodo 24613374 publishes md5 list (5 files)",
+  "licence named in the file: CC BY"
+ ],
+ "authors": [
+  "Pablo",
+  "Nogueira",
+  "Grossi"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "a1a17111f6c2656edc667f038948320875242302d2e7e74a5bed3107f7dfe589",
+ "source_note": "https://zenodo.org/api/records/24613374/files/Jacobian-GROSSI-v2.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}
