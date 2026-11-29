@@ -1,0 +1,19 @@
+{
+ "citation": "Danylo Radchenko, Campbell Wheeler, \"Stark units for real quadratic fields and reciprocity laws\" (preprint, version dated 4 Oct 2026)",
+ "licence": "CC BY-NC",
+ "licence_evidence": [
+  "licence named in the file: CC BY-NC"
+ ],
+ "authors": [
+  "Danylo",
+  "Radchenko",
+  "Campbell",
+  "Wheeler"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "c5bd124157f6548befe2e5c4ddeb52ac3c82040f7641b122d9eadb7636da1a5c",
+ "source_note": "https://www.danrad.net/papers/stark-reciprocity.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-11-29",
+ "sanitized": false
+}
