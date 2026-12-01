@@ -1,0 +1,18 @@
+{
+ "citation": "Naoki Takimoto, \"Alperin–McKay–Navarro Conjecture holds true\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24706428 record: cc-by-4.0",
+  "Zenodo 24706428 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Takimoto"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "2a2b9d46a21c39a4c764e540c4910428bd282f5ed9bfcc910d6fd59bf7872e62",
+ "source_note": "https://zenodo.org/api/records/24706428/files/AMN.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false,
+ "metadata_note": "Author from the Zenodo record (creators: Takimoto, Naoki)."
+}

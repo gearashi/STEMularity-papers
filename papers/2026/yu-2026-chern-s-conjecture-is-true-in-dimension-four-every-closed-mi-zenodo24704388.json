@@ -1,0 +1,18 @@
+{
+ "citation": "Yi Yu, \"Chern's Conjecture Is True in Dimension Four: Every Closed Minimal Hypersurface of S^5 with Constant S Is Isoparametric\", Zenodo (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24704388 record: cc-by-4.0",
+  "Zenodo 24704388 publishes md5 list (2 files); this PDF matches its md5"
+ ],
+ "authors": [
+  "Yu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "8586d61eeca4aeeeca2d28ca02e59b8b7be5f558e9b2525bcdc3e8ea3a8c6607",
+ "source_note": "https://zenodo.org/api/records/24704388/files/Yu_2026_Chern_conjecture_dimension_four.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false,
+ "metadata_note": "Checked by hand 1 Dec 2026: the PDF's own title is \"Chern's conjecture for closed minimal hypersurfaces of the five-sphere\" (Yi Yu), the file Zenodo record 24704388 publishes under the record title above; the checker had missed the match."
+}

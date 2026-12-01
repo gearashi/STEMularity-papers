@@ -1,0 +1,18 @@
+{
+ "citation": "M. Bun, N. S. Mande, J. Thaler, \"Sign-Rank Can Increase Under Intersection\", ICALP 2019, LIPIcs 132, article 30, doi 10.4230/LIPIcs.ICALP.2019.30",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "licence named in the file: CC BY"
+ ],
+ "authors": [
+  "Bun",
+  "Mande",
+  "Thaler"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "ac1044a7f8901169e004fb5e1060c88bce15ea4bdef43047bb117a14e1b93b61",
+ "source_note": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol132-icalp2019/LIPIcs.ICALP.2019.30/LIPIcs.ICALP.2019.30.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false
+}
