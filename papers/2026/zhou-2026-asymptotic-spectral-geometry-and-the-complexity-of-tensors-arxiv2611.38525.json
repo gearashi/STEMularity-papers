@@ -1,0 +1,16 @@
+{
+ "citation": "Huanyi Zhou, \"Asymptotic Spectral Geometry and the Complexity of Tensors\", arXiv:2611.38525 (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2611.38525: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Zhou"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "753d9362224a686739e08de7ca6786a6828893fad3289c34c8ed968e2237f1ae",
+ "source_note": "https://arxiv.org/pdf/2611.38525",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false
+}

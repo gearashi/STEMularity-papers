@@ -1,0 +1,16 @@
+{
+ "citation": "R. von Känel, \"The effective Shafarevich conjecture for abelian varieties of GL2-type\", Forum Math. Sigma 9 (2021), e39",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "licence named in the file: CC BY"
+ ],
+ "authors": [
+  "Känel"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "5749ce3a371c571655b44174e2a0d65c2e53dc179f518f0e52d585ff73da46f9",
+ "source_note": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5DA2DC5985591DFBC9A26C20BA22F49B/S2050509421000293a.pdf/div-class-title-the-effective-shafarevich-conjecture-for-abelian-varieties-of-span-class-inlineformula-span-class-alternatives-img-class-inline-graphic-mathjax-alternative-mathjax-alt-graphic-mathjax-off-data-mimesubtype-png-data-type-src-staticdomain-binary-version-id-urn-cambridge-org-id-binary-20210518170522040-0287-s2050509421000293-s2050509421000293-inline1-png-span-class-mathjax-tex-wrapper-data-mathjax-type-texmath-span-class-tex-math-mathjax-tex-math-mathjax-on-text-gl-2-span-span-span-span-type-div.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false
+}
