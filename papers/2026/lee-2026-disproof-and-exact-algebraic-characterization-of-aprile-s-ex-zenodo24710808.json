@@ -1,0 +1,17 @@
+{
+ "citation": "Y.-J. Lee, \"Disproof and Exact Algebraic Characterization of Aprile's Extended Formulation Dimension Conjecture\", Zenodo 10.5281/zenodo.24710808 (concept 24710807), 1 Dec 2026 (Lean 4, Python verifier)",
+ "licence": "MIT",
+ "licence_evidence": [
+  "Zenodo 24710808 record: mit-license",
+  "Zenodo 24710808 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Lee"
+ ],
+ "licence_note": "This file keeps its own licence (MIT) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "09fb6760d4aef3703a72f59a6bff016751998dbfa94f5209633634eeb511ccac",
+ "source_note": "https://zenodo.org/api/records/24710808/files/Main.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false
+}

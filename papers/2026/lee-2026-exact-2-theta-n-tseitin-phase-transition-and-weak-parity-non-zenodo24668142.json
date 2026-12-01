@@ -1,0 +1,17 @@
+{
+ "citation": "Y.-J. Lee, \"Exact 2^(-Theta(n)) Tseitin Phase Transition and Weak-Parity Nonnegative Rank in Algebraic Monotone Calculus\", Zenodo 10.5281/zenodo.24668142 (concept 24668141), 30 Nov 2026 (Lean 4.36.0)",
+ "licence": "MIT",
+ "licence_evidence": [
+  "Zenodo 24668142 record: mit-license",
+  "Zenodo 24668142 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Lee"
+ ],
+ "licence_note": "This file keeps its own licence (MIT) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "a7205f03d66478514c769f31962e594129b279a395a7aa1595b821981b867fe5",
+ "source_note": "https://zenodo.org/api/records/24668142/files/Main.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false
+}

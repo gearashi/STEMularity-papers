@@ -1,0 +1,17 @@
+{
+ "citation": "Y.-J. Lee, \"Non-Additivity of Extension Complexity for 0/1-Polytopes and Zero-Density Additivity\", Zenodo 10.5281/zenodo.24687463 (concept 24687462), 30 Nov 2026 (Lean)",
+ "licence": "MIT",
+ "licence_evidence": [
+  "Zenodo 24687463 record: mit-license",
+  "Zenodo 24687463 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Lee"
+ ],
+ "licence_note": "This file keeps its own licence (MIT) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "76a64b1d645fafadaebab6c7219fa1a2acd60308cafeaf615e05761a407c1970",
+ "source_note": "https://zenodo.org/api/records/24687463/files/Main.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false
+}

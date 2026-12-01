@@ -1,0 +1,17 @@
+{
+ "citation": "M. Jaswal, \"Z is Diophantine in every totally real cubic field\", Zenodo record 24674015 (all versions 24674014), with PARI/GP certificates (Zenodo 24674010/24674011) (Nov-Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24674015 record: cc-by-4.0",
+  "Zenodo 24674015 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Jaswal"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "afdb75f4fd79c5b71474eab03d653fc9132188c95662e7faa4df88378fe96475",
+ "source_note": "https://zenodo.org/api/records/24674015/files/jaswal-z-totally-real-cubic.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false
+}

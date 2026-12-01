@@ -1,0 +1,17 @@
+{
+ "citation": "T. Oikawa, \"Correlation Decay, Local Incompressibility, and an Exponential Circuit Lower Bound for SAT\", Zenodo 10.5281/zenodo.20789388 (pair 20789387), 30 Nov 2026",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 20789388 record: cc-by-4.0",
+  "Zenodo 20789388 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Oikawa"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "638e6fcf03e83daa163e0cc3c349fdcce31cfbae4bf689c1a96bf3776a4dcb7e",
+ "source_note": "https://zenodo.org/api/records/20789388/files/Correlation%20Decay,%20Local%20Incompressibility,%20and%20an%20Exponential%20Circuit%20Lower%20Bound%20for%20SAT.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-01",
+ "sanitized": false
+}
