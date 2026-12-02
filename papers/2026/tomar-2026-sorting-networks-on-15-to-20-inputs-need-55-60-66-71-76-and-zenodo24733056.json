@@ -1,0 +1,17 @@
+{
+ "citation": "T. S. Tomar, \"Sorting networks on 15 to 20 inputs need 55, 60, 66, 71, 76 and 81 comparators\", Zenodo preprint v5 (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24733056 record: cc-by-4.0",
+  "Zenodo 24733056 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Tomar"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "cccfaa4fda6ade6010a23c9515cee74efb0d9d578526d9c85fe1f9004ea5c63a",
+ "source_note": "https://zenodo.org/api/records/24733056/files/Tomar-2026-sorting-networks-15-to-20-inputs-v5.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-02",
+ "sanitized": false
+}
