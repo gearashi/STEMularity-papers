@@ -1,0 +1,18 @@
+{
+ "citation": "Nidhal Mghirbi and Seth Douglas, \"Kaplansky's conjectures fail for torsion-free hyperbolic groups in positive characteristic\", Zenodo v1.0.4 (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24638240 record: cc-by-4.0",
+  "Zenodo 24638240 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Mghirbi",
+  "Douglas"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "c09df12ad106783f04ae425983a46ea6cc3154349ff90d3e595112d857fe50fd",
+ "source_note": "https://zenodo.org/api/records/24638240/files/kaplansky-conjectures-hyperbolic-groups-v1.0.4.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-08",
+ "sanitized": false
+}

@@ -1,0 +1,17 @@
+{
+ "citation": "B. Marquez Rivera, computer-assisted verification of Erdős #580 for n ≤ 27, Zenodo record (8 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24963625 record: cc-by-4.0",
+  "Zenodo 24963625 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Marquez Rivera"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "a31edd028129ae8db7355803fd18ba822b96d20914887697f27597f20deece83",
+ "source_note": "https://zenodo.org/api/records/24963625/files/erdos580_revision8_review.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-08",
+ "sanitized": true
+}

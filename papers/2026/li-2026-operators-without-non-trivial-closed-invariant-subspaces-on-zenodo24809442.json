@@ -1,0 +1,18 @@
+{
+ "citation": "A. C. Li, \"Operators Without Non-Trivial Closed Invariant Subspaces on Atomless Lebesgue Spaces Lᵖ([0,1])\", Zenodo preprint (4 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24809442 record: cc-by-4.0",
+  "Zenodo 24809442 publishes md5 list (1 files)",
+  "licence named in the file: CC BY"
+ ],
+ "authors": [
+  "Li"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "5e01d9b2239ac2fcf45fee08850faa55cd7bd1284db923ead45c3e5c999b958f",
+ "source_note": "https://zenodo.org/api/records/24809442/files/Operators-Without-Invariant-Subspaces-on-Atomless-Lp.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-08",
+ "sanitized": false
+}
