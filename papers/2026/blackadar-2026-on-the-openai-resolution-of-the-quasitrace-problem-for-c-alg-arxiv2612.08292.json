@@ -1,0 +1,17 @@
+{
+ "citation": "B. Blackadar and M. Rørdam, \"On the OpenAI resolution of the quasitrace problem for C*-algebras\", arXiv:2612.08292 (8 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.08292: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Blackadar",
+  "Rørdam"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "097c8e90563fc03f2eb35df8f005ef628dc2301eea81855863486e6df8e68ba2",
+ "source_note": "https://arxiv.org/pdf/2612.08292",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-08",
+ "sanitized": false
+}

@@ -1,0 +1,16 @@
+{
+ "citation": "C. Comin, \"Explicit Strongly Polynomial Bounds for Mean-Payoff and Parity Games\", arXiv:2612.09645 (8 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.09645: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Comin"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "159eb15c991604ec4f95259b932aa3570c9173f1180b172ad7caab22ee730f67",
+ "source_note": "https://arxiv.org/pdf/2612.09645",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-08",
+ "sanitized": false
+}

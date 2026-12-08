@@ -1,0 +1,17 @@
+{
+ "citation": "A. Burungale and M. Bhargava, \"Hilbert's tenth problem over totally real number fields\", arXiv:2612.08971 (8 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.08971: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Burungale",
+  "Bhargava"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "0bdd6e56aa005c5f8433d6bfaed98fe67aeb3fb4685cacf23915ea2a0e29b5d9",
+ "source_note": "https://arxiv.org/pdf/2612.08971",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-08",
+ "sanitized": false
+}

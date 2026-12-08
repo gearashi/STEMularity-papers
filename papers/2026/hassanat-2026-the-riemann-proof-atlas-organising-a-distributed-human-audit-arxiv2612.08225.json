@@ -1,0 +1,16 @@
+{
+ "citation": "A. B. Hassanat, \"The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis\", arXiv:2612.08225 (8 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.08225: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Hassanat"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "89190c757d61be57578aafeb511a731cfff20cec98173135c6481363b146b36d",
+ "source_note": "https://arxiv.org/pdf/2612.08225",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-08",
+ "sanitized": false
+}
