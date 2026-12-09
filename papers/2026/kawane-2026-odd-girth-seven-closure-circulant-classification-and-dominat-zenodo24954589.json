@@ -1,0 +1,17 @@
+{
+ "citation": "R. R. Kawane, \"Odd-Girth Seven Closure, Circulant Classification, and Domination Barriers for Erdős Problem 1111\", Zenodo preprint v2 (7 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24954589 record: cc-by-4.0",
+  "Zenodo 24954589 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Kawane"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "c947d4cc6617ca5289993b758e801401bc144ba9cc7b2099929d2f603fb83be4",
+ "source_note": "https://zenodo.org/api/records/24954589/files/Kawane_2026_Erdos1111_OddGirth7_Closure_And_Domination_Barriers_v2.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-09",
+ "sanitized": false
+}
