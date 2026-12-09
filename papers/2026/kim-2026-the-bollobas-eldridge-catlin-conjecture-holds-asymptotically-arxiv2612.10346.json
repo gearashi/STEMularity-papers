@@ -1,0 +1,19 @@
+{
+ "citation": "Jaehoon Kim and Hong Liu, \"The Bollobás-Eldridge-Catlin conjecture holds asymptotically\", arXiv:2612.10346 (8 Dec 2026 mailing)",
+ "licence": "CC BY-NC-SA",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.10346: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+ ],
+ "authors": [
+  "Jaehoon",
+  "Kim",
+  "Hong",
+  "Liu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-SA) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "d70b3d7fe6fce4b248bf39b48d0f4af6ababd2298a20571e1b1d053dcb73ab7f",
+ "source_note": "https://arxiv.org/pdf/2612.10346",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-09",
+ "sanitized": false
+}

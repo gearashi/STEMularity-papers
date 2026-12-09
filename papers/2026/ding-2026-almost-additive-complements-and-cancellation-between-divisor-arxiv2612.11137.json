@@ -1,0 +1,20 @@
+{
+ "citation": "Yuchen Ding, Huixi Li and Zihan Zhang, \"Almost additive complements and cancellation between divisor sums of adjacent dimensions\", arXiv:2612.11137 (8 Dec 2026 mailing)",
+ "licence": "CC BY-NC-SA",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.11137: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+ ],
+ "authors": [
+  "Yuchen",
+  "Ding",
+  "Huixi",
+  "Zihan",
+  "Zhang"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-SA) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "bb49a35f4ed9d13bc51d91a061746bbbf9ac88f1483c7871f93e8b9c3d6d2ff2",
+ "source_note": "https://arxiv.org/pdf/2612.11137",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-09",
+ "sanitized": false
+}
