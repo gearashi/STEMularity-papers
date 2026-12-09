@@ -1,0 +1,17 @@
+{
+ "citation": "Walters and Bassom, \"The critical Reynolds number of plane Poiseuille flow: existence, rigorous enclosure, and spectral stability …\", arXiv:2612.03003 (2 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.03003: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Walters",
+  "Bassom"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "c73296e0419582306479029483bba9f1e0290ab483665f695af5e8fa091fb3af",
+ "source_note": "https://arxiv.org/pdf/2612.03003",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-09",
+ "sanitized": false
+}

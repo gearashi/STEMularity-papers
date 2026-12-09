@@ -1,0 +1,17 @@
+{
+ "citation": "M. Davidson and A. Raja, \"Four-window Pearson determinants and the irrationality measure of ζ(3)\", arXiv:2612.04171 (v1, 2 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.04171: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Davidson",
+  "Raja"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "05ccd1c1aa2c06d69169868edd6ab9dc25305664f217f8153d407572db9c2a96",
+ "source_note": "https://arxiv.org/pdf/2612.04171",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-09",
+ "sanitized": false
+}
