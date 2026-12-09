@@ -3,12 +3,12 @@
  "licence": "CC BY",
  "licence_evidence": [
   "DataCite 10.48550/arXiv.2612.11578: https://creativecommons.org/licenses/by/4.0/legalcode",
-  "licence named in the file: Apache-2.0"
+  "the file names Apache-2.0 only for the Lean code of its GitHub release (licence headers); the paper's own licence is the CC BY 4.0 above"
  ],
  "authors": [
-  "Javanmard",
-  "Mirrokni",
-  "Woodruff"
+  "Adel Javanmard",
+  "Vahab Mirrokni",
+  "David P. Woodruff"
  ],
  "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
  "sha256": "12c46c3e9929300991e1c043487d1363e7d7555625b0ad7d1e4f9dc90256303e",

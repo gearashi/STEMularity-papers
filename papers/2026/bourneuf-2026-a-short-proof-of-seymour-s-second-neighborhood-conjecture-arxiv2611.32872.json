@@ -5,14 +5,10 @@
   "DataCite 10.48550/arXiv.2611.32872: https://creativecommons.org/licenses/by/4.0/legalcode"
  ],
  "authors": [
-  "Romain",
-  "Bourneuf",
-  "Pierre",
-  "Charbit",
-  "Samuel",
-  "Coulomb",
-  "Stéphan",
-  "Thomassé"
+  "Romain Bourneuf",
+  "Pierre Charbit",
+  "Samuel Coulomb",
+  "Stéphan Thomassé"
  ],
  "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
  "sha256": "36777e52cf6572130d3ece422df3dd54487e164d6103b7069e9051c95f9bcd26",

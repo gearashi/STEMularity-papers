@@ -5,12 +5,9 @@
   "DataCite 10.48550/arXiv.2611.32334: https://creativecommons.org/licenses/by/4.0/legalcode"
  ],
  "authors": [
-  "Dror",
-  "Aiger",
-  "Sariel",
-  "Har-Peled",
-  "Goran",
-  "Žužić"
+  "Dror Aiger",
+  "Sariel Har-Peled",
+  "Goran Žužić"
  ],
  "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
  "sha256": "22c0f626d9a786b92eaaed2d3cf8a5d174347cce72e81898181b683e218bd219",
