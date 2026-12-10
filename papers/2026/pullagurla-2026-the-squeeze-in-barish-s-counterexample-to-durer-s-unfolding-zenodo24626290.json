@@ -1,0 +1,17 @@
+{
+ "citation": "Aditya Reddy Pullagurla, \"The squeeze in Barish's counterexample to Dürer's unfolding conjecture\", Zenodo (Nov 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24626290 record: cc-by-4.0",
+  "Zenodo 24626290 publishes md5 list (3 files)"
+ ],
+ "authors": [
+  "Aditya Reddy Pullagurla"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "f2675be6716c9ffaeb5edf54d576721aea9848c125e11107801232c07ae89cda",
+ "source_note": "https://zenodo.org/api/records/24626290/files/durer-squeeze-538.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-10",
+ "sanitized": false
+}

@@ -1,0 +1,17 @@
+{
+ "citation": "Tomohiro Koana and Soh Kumabe, \"A Polynomial Compression Lower Bound for Directed Feedback Vertex Set\", arXiv:2612.13108 (cs.DS, 9 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.13108: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Tomohiro Koana",
+  "Soh Kumabe"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "f510828771cb65f9f1e9bb1f47834a28837877501ebfe57c548ea3f423c3c527",
+ "source_note": "https://arxiv.org/pdf/2612.13108",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-10",
+ "sanitized": false
+}

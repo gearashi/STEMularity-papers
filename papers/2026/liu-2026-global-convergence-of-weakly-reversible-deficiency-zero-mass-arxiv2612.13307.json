@@ -1,0 +1,17 @@
+{
+ "citation": "Jiangtao Liu and Pengtao Huang, \"Global Convergence of Weakly Reversible Deficiency Zero Mass Action Systems\", arXiv:2612.13307 (cs.LO, 9 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.13307: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Jiangtao Liu",
+  "Pengtao Huang"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "321f4e79a0cf56098e430646e442c9b236fa825443238210a35a606ba688d400",
+ "source_note": "https://arxiv.org/pdf/2612.13307",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-10",
+ "sanitized": false
+}
