@@ -1,0 +1,17 @@
+{
+ "citation": "Lee Marshall, \"One operator without non-trivial closed invariant subspaces on every separable rearrangement-invariant space on [0, 1]\", Zenodo 24990977 (December 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24990977 record: cc-by-4.0",
+  "Zenodo 24990977 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Lee Marshall"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "737d689b9277e49dc05136dd5fe2f9463ddb20b59e73f238e2d6521c527e7f3c",
+ "source_note": "https://zenodo.org/records/24990978/files/isp-lp-reflexive.zip (member paper.pdf, copied from the 10 Dec code ZIP)",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-10",
+ "sanitized": false
+}
