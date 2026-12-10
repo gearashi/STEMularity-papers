@@ -1,0 +1,17 @@
+{
+ "citation": "Yueer Yang, \"A proof of Vaught's conjecture for stable theories with elementary algebraic closures\", Zenodo (9 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 24989685 record: cc-by-4.0",
+  "Zenodo 24989685 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Yueer Yang"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "1a9bc70282ea02c715538cd1f578c0aecb65a3f4fd283e38b3a7134bff1580bd",
+ "source_note": "https://zenodo.org/api/records/24989685/files/Vaught_Elementary_Algebraic_Closures_Yueer_Yang_v2.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-10",
+ "sanitized": true
+}
