@@ -1,0 +1,17 @@
+{
+ "citation": "Fuquan Fang and Yunhui Wu, \"Positively curved metrics on S^2 x S^2 via 2nd variation\", arXiv:2612.15031 (math.DG, 10 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.15031: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Fuquan Fang",
+  "Yunhui Wu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "b12b0def11cffe7ab0ca4d4285b5dfdaf6f55c09fc165173749b3b2b07e0844d",
+ "source_note": "https://arxiv.org/pdf/2612.15031",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-11",
+ "sanitized": false
+}

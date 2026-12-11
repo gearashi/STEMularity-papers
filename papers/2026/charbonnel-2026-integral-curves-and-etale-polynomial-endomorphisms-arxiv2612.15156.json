@@ -1,0 +1,16 @@
+{
+ "citation": "Jean-Yves Charbonnel, \"Integral curves and Etale polynomial endomorphisms\", arXiv:2612.15156 (math.AG, 10 Dec 2026)",
+ "licence": "CC0",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.15156: https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+ ],
+ "authors": [
+  "Jean-Yves Charbonnel"
+ ],
+ "licence_note": "This file keeps its own licence (CC0) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "ef66965c87559d6e445cc624bee55ca195b66f4c0849f04d071dfcb4307abe0c",
+ "source_note": "https://arxiv.org/pdf/2612.15156",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-11",
+ "sanitized": false
+}

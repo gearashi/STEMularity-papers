@@ -1,0 +1,21 @@
+{
+ "citation": "Madhumita Kundu, Daniel Lokshtanov, Fahad Panolan, M. S. Ramanujan, Saket Saurabh, Meirav Zehavi and others, \"Directed Feedback Vertex Set has No Polynomial Kernel\", arXiv:2612.15451 (cs.DS, 9 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.15451: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Madhumita Kundu",
+  "Daniel Lokshtanov",
+  "Fahad Panolan",
+  "M. S. Ramanujan",
+  "Saket Saurabh",
+  "Meirav Zehavi"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "45576d1962ab3647e2146278ce453939905fb69f88d0c446a327b5c7303dab86",
+ "source_note": "https://arxiv.org/pdf/2612.15451",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-11",
+ "sanitized": false
+}

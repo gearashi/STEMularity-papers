@@ -1,0 +1,17 @@
+{
+ "citation": "Dmitri Burago and Hongda Qiu, \"Rigidity and positive curvature near product metrics on S^2 x S^2\", arXiv:2612.00394 (math.DG, 30 Nov 2026)",
+ "licence": "CC0",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.00394: https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+ ],
+ "authors": [
+  "Dmitri Burago",
+  "Hongda Qiu"
+ ],
+ "licence_note": "This file keeps its own licence (CC0) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "8916c5cd4e31624f85755434641fc80eb09e51e8b57656a49c47ccd72fef8d37",
+ "source_note": "https://arxiv.org/pdf/2612.00394",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-11",
+ "sanitized": false
+}
