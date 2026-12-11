@@ -1,0 +1,17 @@
+{
+ "citation": "Wesley Wan, \"An improved upper bound for isosceles triples in planar point sets\", Zenodo 10.5281/zenodo.25028118 (preprint, 9 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25028118 record: cc-by-4.0",
+  "Zenodo 25028118 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Wesley Wan"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "314ec2b1b2509a3b7b8c49f45b681b7a34a5e9532383eb0cd66400824e7548ef",
+ "source_note": "https://zenodo.org/api/records/25028118/files/An_improved_upper_bound_for_isosceles_triples_in_planar_point_sets%20(1).pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-11",
+ "sanitized": false
+}
