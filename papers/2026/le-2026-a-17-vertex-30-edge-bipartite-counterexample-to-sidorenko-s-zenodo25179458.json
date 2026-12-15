@@ -1,0 +1,17 @@
+{
+ "citation": "Linh V. H. Le, \"A 17-Vertex, 30-Edge Bipartite Counterexample to Sidorenko's Conjecture\", Zenodo (14 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25179458 record: cc-by-4.0",
+  "Zenodo 25179458 publishes md5 list (5 files)"
+ ],
+ "authors": [
+  "Linh V. H. Le"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "09166b761f428ef5316b0d573bb66a74eda4b8960fa360d91b42ac20c481ac80",
+ "source_note": "https://zenodo.org/api/records/25179459/files/RESEARCH_NOTE.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-15",
+ "sanitized": false
+}
