@@ -1,0 +1,19 @@
+{
+ "citation": "Catalin Badea, Francisco Calderaro, Waleed Noor and Lua Viana Reis, \"A Hilbert space counterexample to the invariant subset problem\", arXiv:2612.17942 (math.FA, 14 Dec 2026 mailing)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.17942: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Catalin Badea",
+  "Francisco Calderaro",
+  "Waleed Noor",
+  "Lua Viana Reis"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "db08fd017f62b1087e8dbdec89dc1190ec60aa858b66e334969c17d5e9790fb8",
+ "source_note": "https://arxiv.org/pdf/2612.17942",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-15",
+ "sanitized": false
+}

@@ -1,0 +1,18 @@
+{
+ "citation": "Tejasvi Singh Tomar, Louis-Martin Rousseau and Isaac Rudich, \"Optimal 3×3 Matrix Multiplication over Z\", arXiv:2612.19539 (cs.CC, 15 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.19539: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Tejasvi Singh Tomar",
+  "Louis-Martin Rousseau",
+  "Isaac Rudich"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "c0ed668e0bdc6fd1e447c1f76432aa459e613df8611fbea97d51657390a2b50f",
+ "source_note": "https://arxiv.org/pdf/2612.19539",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-15",
+ "sanitized": false
+}
