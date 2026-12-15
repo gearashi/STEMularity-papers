@@ -1,0 +1,16 @@
+{
+ "citation": "Shmuel Friedland, \"A modified DLR equation and the Furstenberg p-q conjecture\", arXiv:2612.21022 (math.DS, 15 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.21022: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Shmuel Friedland"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "0e17d9062ee8cf918924d165ce2e70ec772a81aa16c949ff9c8d675a7cd8cb35",
+ "source_note": "https://arxiv.org/pdf/2612.21022",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-15",
+ "sanitized": false
+}
