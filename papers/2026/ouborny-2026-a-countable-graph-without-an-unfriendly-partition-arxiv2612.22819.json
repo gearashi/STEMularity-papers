@@ -1,0 +1,16 @@
+{
+ "citation": "Jan Ouborny, \"A countable graph without an unfriendly partition\", arXiv:2612.22819 (math.CO, 15 Dec 2026)",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.22819: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+ ],
+ "authors": [
+  "Jan Ouborny"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "fb190d6ed3b2c1590e819ae9344931676769d30d3e3cc40cf70b6aab6b7cad80",
+ "source_note": "https://arxiv.org/pdf/2612.22819",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-16",
+ "sanitized": false
+}

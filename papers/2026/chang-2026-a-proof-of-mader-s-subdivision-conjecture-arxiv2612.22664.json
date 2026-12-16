@@ -1,0 +1,19 @@
+{
+ "citation": "Yufei Chang, Yangyang Cheng, Zhilan Wang and Shuo Wei, \"A Proof of Mader's Subdivision Conjecture\", arXiv:2612.22664 (math.CO, 15 Dec 2026)",
+ "licence": "CC0",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.22664: https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+ ],
+ "authors": [
+  "Yufei Chang",
+  "Yangyang Cheng",
+  "Zhilan Wang",
+  "Shuo Wei"
+ ],
+ "licence_note": "This file keeps its own licence (CC0) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "a451479b1f9e2ae6ac337c9113c9f0da46ceefc82f5d16d7ffe80892fdcda257",
+ "source_note": "https://arxiv.org/pdf/2612.22664",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-16",
+ "sanitized": false
+}
