@@ -1,0 +1,17 @@
+{
+ "citation": "Alex Gu, \"Four-connected toroidal graphs are Hamiltonian\", PALOMAR-2026-12-16-000051 (Lean 4, 16 Dec 2026); paper Zenodo 10.5281/zenodo.25153575",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25153575 record: cc-by-4.0",
+  "Zenodo 25153575 publishes md5 list (3 files)"
+ ],
+ "authors": [
+  "Alex Gu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "0b17022adff6680d07d71db9f08be2946deacba6f9fe8fe034d5b3ae46c70356",
+ "source_note": "https://zenodo.org/records/25153575/files/grunbaum-nash-williams.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-17",
+ "sanitized": false
+}

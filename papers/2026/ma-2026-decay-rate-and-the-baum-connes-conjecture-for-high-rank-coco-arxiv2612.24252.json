@@ -1,0 +1,18 @@
+{
+ "citation": "Ma et al., \"Decay rate and the Baum–Connes conjecture for high-rank cocompact lattices\", arXiv:2612.24252 (16 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.24252: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Qiaochu Ma",
+  "Shivam Tiwari",
+  "Guoliang Yu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "20642d2eddb360dd81d83a69c8fa20e6eed3298fa599f05bf39bd73ca76a9e98",
+ "source_note": "https://arxiv.org/pdf/2612.24252",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-17",
+ "sanitized": false
+}

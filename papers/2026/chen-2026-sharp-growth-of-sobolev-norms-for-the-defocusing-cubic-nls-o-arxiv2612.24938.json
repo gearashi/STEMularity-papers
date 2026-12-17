@@ -1,0 +1,16 @@
+{
+ "citation": "Chen, \"Sharp growth of Sobolev norms for the defocusing cubic NLS on the square torus\", arXiv:2612.24938 (16 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.24938: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Xi Chen"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "57c7ff803955f3f1a8c4214802913500c63206395757ca08a7b7e718c837b9fd",
+ "source_note": "https://arxiv.org/pdf/2612.24938",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-17",
+ "sanitized": false
+}

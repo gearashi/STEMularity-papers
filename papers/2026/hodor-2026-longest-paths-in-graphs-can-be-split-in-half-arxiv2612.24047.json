@@ -1,0 +1,17 @@
+{
+ "citation": "Hodor et al., \"Longest paths in graphs can be split in half\", arXiv:2612.24047 (16 Dec 2026)",
+ "licence": "CC BY-NC-SA",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.24047: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+ ],
+ "authors": [
+  "Jędrzej Hodor",
+  "Martin Milanič"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-SA) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "8a19e105f8606d861da7da54f633be94ef1c888369a42baedbd997e495aec8ef",
+ "source_note": "https://arxiv.org/pdf/2612.24047",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-17",
+ "sanitized": false
+}
