@@ -1,0 +1,17 @@
+{
+ "citation": "Yuan Chen and Zhiquan Hu, \"On Tuza's conjecture for complete 4-partite graphs\", arXiv:2612.26692 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.26692: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Yuan Chen",
+  "Zhiquan Hu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "1bc2fe211fbc41dfcf25a33ff91b98ca6b7405c5aad8452f3911bbe08f9ae27e",
+ "source_note": "https://arxiv.org/pdf/2612.26692",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

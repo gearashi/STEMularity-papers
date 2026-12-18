@@ -1,0 +1,18 @@
+{
+ "citation": "Manvir Jaswal and Jack Ryan, \"The constant field is Diophantine in every finitely generated field of characteristic zero\", Zenodo 10.5281/zenodo.25335290 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25335290 record: cc-by-4.0",
+  "Zenodo 25335290 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Manvir Jaswal",
+  "Jack Ryan"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "a799670a88bbaee88d5d2272c36aa124be2e6ee350316f254ba820cb8d2ab1cb",
+ "source_note": "https://zenodo.org/api/records/25335291/files/jaswal-constant-field-diophantine.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

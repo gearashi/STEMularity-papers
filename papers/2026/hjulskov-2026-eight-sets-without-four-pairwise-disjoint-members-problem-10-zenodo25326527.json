@@ -1,0 +1,17 @@
+{
+ "citation": "Hjulskov, \"Eight-sets without four pairwise disjoint members (Problem #1020)\", Zenodo 10.5281/zenodo.25326527 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25326527 record: cc-by-4.0",
+  "Zenodo 25326527 publishes md5 list (3 files)"
+ ],
+ "authors": [
+  "Rasmus Hjulskov"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "f86974c1aea8239858fe5e077f4945a4c6b541b3999828ed5fa70e8c1ea8fd7c",
+ "source_note": "https://zenodo.org/api/records/25326528/files/erdos-1020-eight-sets-v1.0.0-paper.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

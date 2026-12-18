@@ -1,0 +1,16 @@
+{
+ "citation": "Ankan Sadhu, \"Crossing Numbers of Complete Graphs with a Matching or a Hamiltonian Cycle Removed\", arXiv:2612.25517 (17 Dec 2026)",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.25517: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+ ],
+ "authors": [
+  "Ankan Sadhu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "9a10c3a2dd786b981b26038f35c07526b53619cf9fe7b56d6f3fba1c73013fde",
+ "source_note": "https://arxiv.org/pdf/2612.25517",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

@@ -1,0 +1,17 @@
+{
+ "citation": "David Kofoed Wind, \"Counterexamples to Thomassen's conjecture on Hamiltonian edge deletion and contraction\", arXiv:2612.25268 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.25268: https://creativecommons.org/licenses/by/4.0/legalcode",
+  "licence named in the file: CC BY"
+ ],
+ "authors": [
+  "David Kofoed Wind"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "a277df9af8cb73b9d8848a7be035e153cdac3316f37a2fc2093448f8a736d7ce",
+ "source_note": "https://arxiv.org/pdf/2612.25268",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

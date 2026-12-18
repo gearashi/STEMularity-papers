@@ -1,0 +1,17 @@
+{
+ "citation": "Adam Cushman and Jacob Glidewell, \"A note on additive energy for squares in arithmetic progressions\", arXiv:2612.27034 (17 Dec 2026)",
+ "licence": "CC BY-NC-SA",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.27034: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+ ],
+ "authors": [
+  "Adam Cushman",
+  "Jacob Glidewell"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-SA) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "93a7c26f9b99beaea79fd01bd7dc9c3f29c5f7b9c898213543757cf4e05b1565",
+ "source_note": "https://arxiv.org/pdf/2612.27034",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

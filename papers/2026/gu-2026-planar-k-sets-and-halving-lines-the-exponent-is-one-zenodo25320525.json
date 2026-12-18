@@ -1,0 +1,17 @@
+{
+ "citation": "Qiyuan (Alex) Gu, \"Planar k-sets and halving lines: the exponent is one\", Zenodo 10.5281/zenodo.25320525 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25320525 record: cc-by-4.0",
+  "Zenodo 25320525 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Qiyuan (Alex) Gu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "c767c9ca88413dd6e28b1f3f5d1b57fecf94a594fd3181fa13e1bc09de468919",
+ "source_note": "https://zenodo.org/api/records/25320525/files/halving_lines.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

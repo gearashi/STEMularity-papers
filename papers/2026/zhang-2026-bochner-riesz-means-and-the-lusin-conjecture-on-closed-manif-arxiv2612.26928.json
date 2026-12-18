@@ -1,0 +1,16 @@
+{
+ "citation": "Cheng Zhang, \"Bochner--Riesz means and the Lusin conjecture on closed manifolds\", arXiv:2612.26928 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.26928: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Cheng Zhang"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "3b9aed986ff1ead3a9a40c8ee736dfe38172ef33fc4c00a8c6afbb403e708fad",
+ "source_note": "https://arxiv.org/pdf/2612.26928",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

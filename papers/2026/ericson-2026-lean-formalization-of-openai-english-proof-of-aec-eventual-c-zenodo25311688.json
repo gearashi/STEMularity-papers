@@ -1,0 +1,17 @@
+{
+ "citation": "Lars Ericson, \"Lean formalization of OpenAI English proof of AEC eventual categoricity\", Zenodo 10.5281/zenodo.25311688 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25311688 record: cc-by-4.0",
+  "Zenodo 25311688 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Lars Ericson"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "81a245007447e317fcb2bbd9e002c4d9c1c79f694430b8c01c20dd8a1244b989",
+ "source_note": "https://zenodo.org/api/records/25311689/files/aec.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

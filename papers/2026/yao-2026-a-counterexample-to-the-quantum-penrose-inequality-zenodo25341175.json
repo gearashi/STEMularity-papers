@@ -1,0 +1,17 @@
+{
+ "citation": "Shaohui Yao, \"A Counterexample to the Quantum Penrose Inequality\", Zenodo 10.5281/zenodo.25341175 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25341175 record: cc-by-4.0",
+  "Zenodo 25341175 publishes md5 list (7 files)"
+ ],
+ "authors": [
+  "Shaohui Yao"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "f1a4fb62fef49994a8328d505989bb4f72ddbf9fae35bbe96cbe599689c277b4",
+ "source_note": "https://zenodo.org/api/records/25341176/files/quantum-penrose.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

@@ -1,0 +1,17 @@
+{
+ "citation": "Sanjay Keerthan, \"Erdős Problem #52 from the Alpöge–Anonymous sum-product theorem: a Lean bridge, an end-to-end check, and a semantic audit of the 41 statements\", Zenodo 10.5281/zenodo.25337658 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25337658 record: cc-by-4.0",
+  "Zenodo 25337658 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Sanjay Keerthan"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "d6940f25e78338e2d897a89a030d4c30b37e4914be903f3ef33ced3b94caa437",
+ "source_note": "https://zenodo.org/api/records/25337659/files/iis-2612-01581.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

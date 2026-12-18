@@ -1,0 +1,17 @@
+{
+ "citation": "Amir Fernández Ouaridi and Bakhrom Omirov, \"Counterexamples to the Grunewald--O'Halloran conjecture\", arXiv:2612.25385 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.25385: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Amir Fernández Ouaridi",
+  "Bakhrom Omirov"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "847ed93b0df0044f0febc897e23ddc2506d6e3eae1371a8c6716444b23c88734",
+ "source_note": "https://arxiv.org/pdf/2612.25385",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

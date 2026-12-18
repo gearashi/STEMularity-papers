@@ -1,0 +1,17 @@
+{
+ "citation": "Yaoxiang Di and Xing Peng, \"A proof of Snevily's rearrangement conjecture\", arXiv:2612.26628 (17 Dec 2026)",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.26628: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+ ],
+ "authors": [
+  "Yaoxiang Di",
+  "Xing Peng"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "8f0a3b00b235d0bba69ccf10ad8f35f4321ca83e23415fec3e59b75052a93078",
+ "source_note": "https://arxiv.org/pdf/2612.26628",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

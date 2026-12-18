@@ -1,0 +1,19 @@
+{
+ "citation": "Zhong et al., \"Ten-point spherical designs and an antipodal-simplex minimizing phase\", arXiv:2612.26510 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.26510: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Chuang Zhong",
+  "Masaki Kashima",
+  "Ping Li",
+  "Yaping Mao"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "96e1dbd00906f5e67e9f3586570a5e297ec653699a9f9c58702df40ba45a14ca",
+ "source_note": "https://arxiv.org/pdf/2612.26510",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

@@ -1,0 +1,17 @@
+{
+ "citation": "Jonathan Washburn, \"One Obstruction Under Two Proofs: What the OpenAI and Alpöge December 2026 Formal Libraries Share\", Zenodo 10.5281/zenodo.25314480 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25314480 record: cc-by-4.0",
+  "Zenodo 25314480 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Jonathan Washburn"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "8ce54be374fa6781b2990c20e8e350be1d4375b5347fdbe530dc24d1990a62dd",
+ "source_note": "https://zenodo.org/api/records/25314481/files/OneObstructionUnderTwoProofs_Dec2026.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}
