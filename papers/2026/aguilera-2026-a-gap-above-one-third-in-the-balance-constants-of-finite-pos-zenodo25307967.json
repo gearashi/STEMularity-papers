@@ -1,0 +1,16 @@
+{
+ "citation": "Andres Aguilera, \"A gap above one third in the balance constants of finite posets\", Zenodo 10.5281/zenodo.25307967 (16 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "licence named in the file: CC BY"
+ ],
+ "authors": [
+  "Andres Aguilera"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "9b5e8ffb6445ea4c3a17b31d72392c782be92fdbb9cad120490c4df14ebbfdb0",
+ "source_note": "https://zenodo.org/api/records/25307968/files/brightwell-gap.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

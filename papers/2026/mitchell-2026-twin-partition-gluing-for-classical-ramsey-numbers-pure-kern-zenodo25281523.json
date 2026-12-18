@@ -1,0 +1,17 @@
+{
+ "citation": "Will Mitchell, \"Twin-Partition Gluing for Classical Ramsey Numbers: Pure-Kernel Lean 4 Proofs of R(9, 11) >= 622 and R(10, 12) >= 862\", Zenodo 10.5281/zenodo.25281523 (16 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25281523 record: cc-by-4.0",
+  "Zenodo 25281523 publishes md5 list (4 files)"
+ ],
+ "authors": [
+  "Will Mitchell"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "3154e130f5c76ce38623b790ab3ee8700fe8ed1cc7a0e4729cb65dfe2fd86fdf",
+ "source_note": "https://zenodo.org/api/records/25281523/files/Twin_Partition_Gluing_R9_11_ge_622_R10_12_ge_862.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

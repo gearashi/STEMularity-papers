@@ -1,0 +1,17 @@
+{
+ "citation": "Peter Graham, \"The triangle condition for nearest-neighbor bond percolation in ten dimensions\", Zenodo 10.5281/zenodo.25306699 (16 Dec 2026)",
+ "licence": "Apache-2.0",
+ "licence_evidence": [
+  "Zenodo 25306699 record: apache2.0",
+  "Zenodo 25306699 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Peter Graham"
+ ],
+ "licence_note": "This file keeps its own licence (Apache-2.0) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "3f13b697e4f8f9c2c0c3bdc3d3d425aedbb2f235fa26e12cbb8827a2e22b67e3",
+ "source_note": "https://zenodo.org/api/records/25306699/files/percolation-ten-v2.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

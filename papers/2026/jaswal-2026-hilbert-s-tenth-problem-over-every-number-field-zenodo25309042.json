@@ -1,0 +1,18 @@
+{
+ "citation": "Manvir Jaswal and Jack Ryan, \"Hilbert's tenth problem over every number field\", Zenodo 10.5281/zenodo.25309042 (16 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25309042 record: cc-by-4.0",
+  "Zenodo 25309042 publishes md5 list (1 files)"
+ ],
+ "authors": [
+  "Manvir Jaswal",
+  "Jack Ryan"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "27f5bfd0d8f9eff15d38122f1f2a6fb0f0b11956f33c3b9bc0621c37715105ae",
+ "source_note": "https://zenodo.org/api/records/25309042/files/jaswal-h10-every-number-field.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

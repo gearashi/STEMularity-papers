@@ -1,0 +1,17 @@
+{
+ "citation": "Linh V. H. Le, \"A Completely Positive Self-Contained Counterexample to the KNRS and Sidorenko Conjectures on a 17-Vertex, 20-Edge Planar Bipartite Graph\", Zenodo 10.5281/zenodo.25264257 (16 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25264257 record: cc-by-4.0",
+  "Zenodo 25264257 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Linh V. H. Le"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "52923b74f53e0ecaf861aa357273d2a9ed88e1e14c62cf6ead5b6fd8a83f1b3c",
+ "source_note": "https://zenodo.org/api/records/25264258/files/PREPRINT.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

@@ -1,0 +1,17 @@
+{
+ "citation": "Reid Ryo Kawane, \"An Algebraic S5/A5 Parity-Conjugation Construction for the Erdos-Szemeredi 3-Sunflower-Free Capacity (C_49a > 1.570659483828804)\", Zenodo 10.5281/zenodo.25309452 (17 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25309452 record: cc-by-4.0",
+  "Zenodo 25309452 publishes md5 list (6 files)"
+ ],
+ "authors": [
+  "Reid Ryo Kawane"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "66e3d616d0a2ff75408645c62b07e39d884e6910a11d2e1c7b8f09cde0bf50e8",
+ "source_note": "https://zenodo.org/api/records/25309452/files/C49a%20Sunflower%20Capacity%20Lower%20Bound%20S5-A5%20Parity%20Conjugation%20v2.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

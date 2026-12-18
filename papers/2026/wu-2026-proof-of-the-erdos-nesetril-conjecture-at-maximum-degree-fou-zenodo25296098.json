@@ -1,0 +1,18 @@
+{
+ "citation": "Peiwei Wu and Qian Peng, \"Proof of the Erdős–Nešetřil Conjecture at Maximum Degree Four\", Zenodo 10.5281/zenodo.25296098 (16 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25296098 record: cc-by-4.0",
+  "Zenodo 25296098 publishes md5 list (3 files)"
+ ],
+ "authors": [
+  "Peiwei Wu",
+  "Qian Peng"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "33fe15d3631a3940de28e975627635c6cb2ee0cb154c813ae4f920d448fcd730",
+ "source_note": "https://zenodo.org/api/records/25296098/files/main.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}

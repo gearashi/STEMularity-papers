@@ -1,0 +1,17 @@
+{
+ "citation": "Qiyuan (Alex) Gu, \"A counterexample to Margulis' conjecture on measures invariant under diagonal subgroups\", Zenodo 10.5281/zenodo.25283503 (16 Dec 2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25283503 record: cc-by-4.0",
+  "Zenodo 25283503 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Qiyuan (Alex) Gu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "127422b8948d4718d71e25d903159aebf52407a2cda882f6681740cada10c072",
+ "source_note": "https://zenodo.org/api/records/25283504/files/margulis.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-18",
+ "sanitized": false
+}
