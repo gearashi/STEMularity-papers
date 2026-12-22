@@ -1,0 +1,17 @@
+{
+ "citation": "Efim Sergeevich Markov, \"A Machine-Verified 236-Module Lean 4 Solution Architecture for the Four-Dimensional Yang–Mills Existence and Mass Gap on the Self-Dual D4 Lattice (V.7.0)\" (22 Dec 2026), Zenodo 10.5281/zenodo.25511464",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "Zenodo 25511464 record: cc-by-nc-nd-4.0",
+  "Zenodo 25511464 publishes md5 list (19 files)"
+ ],
+ "authors": [
+  "Efim Sergeevich Markov"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "f4a43e34e12f9a3358bf3c6c55cf91359ba19623b6a1de63028d72e76a4e98bd",
+ "source_note": "https://zenodo.org/api/records/25511464/files/Yang__Mills_(Markov_lean).pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-22",
+ "sanitized": false
+}

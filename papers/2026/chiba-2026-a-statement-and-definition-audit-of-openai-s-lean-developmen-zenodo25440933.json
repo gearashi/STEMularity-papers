@@ -1,0 +1,18 @@
+{
+ "citation": "Fumito Chiba, \"A statement and definition audit of OpenAI's Lean development for the Birch and Swinnerton-Dyer rank conjecture, with an independent rebuild\" (20 Dec 2026), Zenodo 10.5281/zenodo.25440933",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25440933 record: cc-by-4.0",
+  "Zenodo 25440933 publishes md5 list (3 files)",
+  "licence named in the file: CC BY"
+ ],
+ "authors": [
+  "Fumito Chiba"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "fdd07d6a1e13de5278ec2884c304237c42ee3b9f4adf80632b4c156d29ce987d",
+ "source_note": "https://zenodo.org/api/records/25458311/files/Chiba_StatementAudit_BSDLean_2026.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-22",
+ "sanitized": false
+}

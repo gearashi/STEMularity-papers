@@ -1,0 +1,17 @@
+{
+ "citation": "Vlad Podoliako, \"An outside reading of the statement files of OpenAI's Birch and Swinnerton-Dyer family\" (21 Dec 2026), Zenodo 10.5281/zenodo.25467971",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25467971 record: cc-by-4.0",
+  "Zenodo 25467971 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Vlad Podoliako"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "3cf6fa3d4d3c2f462223886e0b03bb3aae4e8fa4ce764e3c90aea8951e8431f8",
+ "source_note": "https://zenodo.org/api/records/25467972/files/outside_reading_openai_bsd_statement_files.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-22",
+ "sanitized": false
+}

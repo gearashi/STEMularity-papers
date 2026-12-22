@@ -1,0 +1,17 @@
+{
+ "citation": "Domenico Cornacchia, \"Every composite Lehmer number has at least seventeen prime factors\" (22 Dec 2026), Zenodo 10.5281/zenodo.25519943",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25519943 record: cc-by-4.0",
+  "Zenodo 25519943 publishes md5 list (4 files)"
+ ],
+ "authors": [
+  "Domenico Cornacchia"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "2c9d24ec23df9c7d34a2e3a9e6e95bed737c77c56dcf225c10212523170ceb32",
+ "source_note": "https://zenodo.org/api/records/25519943/files/lehmer_omega17.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-22",
+ "sanitized": false
+}

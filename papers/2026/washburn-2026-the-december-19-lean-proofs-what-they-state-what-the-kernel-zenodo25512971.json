@@ -1,0 +1,17 @@
+{
+ "citation": "Jonathan Washburn, \"The December 19 Lean Proofs: What They State, What the Kernel Accepted, and What They Share\" (22 Dec 2026), Zenodo 10.5281/zenodo.25512971",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25512971 record: cc-by-4.0",
+  "Zenodo 25512971 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Jonathan Washburn"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "0fc5f09ee12f73c898e310e87445be7ba13844bf92d4dd1a13280cad92fc1af7",
+ "source_note": "https://zenodo.org/api/records/25512971/files/December19LeanProofs_v1.1.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-22",
+ "sanitized": false
+}

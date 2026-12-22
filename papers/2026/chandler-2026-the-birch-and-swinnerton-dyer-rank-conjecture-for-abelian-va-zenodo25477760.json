@@ -1,0 +1,17 @@
+{
+ "citation": "Julius Chandler, \"The Birch and Swinnerton-Dyer rank conjecture for abelian varieties of GL2-type over the rationals\" (21 Dec 2026), Zenodo 10.5281/zenodo.25477760",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25477760 record: cc-by-4.0",
+  "Zenodo 25477760 publishes md5 list (3 files)"
+ ],
+ "authors": [
+  "Julius Chandler"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "db3c22205478024ef480c3b232b98ee1146fa3bad9cd1608b119f316b5092296",
+ "source_note": "https://zenodo.org/api/records/25477760/files/paper.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-22",
+ "sanitized": false
+}

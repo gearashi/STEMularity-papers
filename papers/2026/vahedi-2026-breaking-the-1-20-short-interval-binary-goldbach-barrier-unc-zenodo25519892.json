@@ -1,0 +1,17 @@
+{
+ "citation": "Amir Hossein Vahedi, \"Breaking the 1/20 Short-Interval Binary Goldbach Barrier Unconditionally via Mixed-Monomial Trilinear Dual-LP Certification, Tripartition Harman–Watt–Wong Sieving, and Guth–Maynard Polylogarithmic Transfer\" (22 Dec 2026), Zenodo 10.5281/zenodo.25519892",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "Zenodo 25519892 record: cc-by-4.0",
+  "Zenodo 25519892 publishes md5 list (2 files)"
+ ],
+ "authors": [
+  "Amir Hossein Vahedi"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "effc3890aec0b881e0eedb44b49984a7062250d05a7415af7c2d38a23b7f6d16",
+ "source_note": "https://zenodo.org/api/records/25519892/files/paper.pdf/content",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-22",
+ "sanitized": false
+}
