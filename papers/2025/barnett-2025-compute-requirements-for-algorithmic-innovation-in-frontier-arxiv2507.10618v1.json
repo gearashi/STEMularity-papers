@@ -1,0 +1,16 @@
+{
+ "citation": "Peter Barnett, \"Compute Requirements for Algorithmic Innovation in Frontier AI Models\", arXiv:2507.10618 (2025)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2507.10618: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Peter Barnett"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "f3d978f19ac537888b9f5b72f5b287b05f683e8e96d678f1c4ff88d5e3e6a46c",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2507/2507.10618v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

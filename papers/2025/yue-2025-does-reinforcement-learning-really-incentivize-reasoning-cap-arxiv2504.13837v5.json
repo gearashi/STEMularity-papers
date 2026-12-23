@@ -1,0 +1,23 @@
+{
+ "citation": "Yang Yue, Zhiqi Chen, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, Gao Huang, \"Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?\", arXiv:2504.13837 (2025)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2504.13837: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Yang Yue",
+  "Zhiqi Chen",
+  "Rui Lu",
+  "Andrew Zhao",
+  "Zhaokai Wang",
+  "Yang Yue",
+  "Shiji Song",
+  "Gao Huang"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "76139ea0ba0e9155569c7aa7b8153502f6a5b23fed717af0ca9934ec9d764f9a",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2504/2504.13837v5.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

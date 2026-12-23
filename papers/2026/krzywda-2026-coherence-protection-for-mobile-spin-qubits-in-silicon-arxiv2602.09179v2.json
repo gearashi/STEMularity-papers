@@ -1,0 +1,24 @@
+{
+ "citation": "J. A. Krzywda, Y. Matsumoto, M. De Smet, L. Tryputen, S. L. de Snoo, S. V. Amitonov, E. van Nieuwenburg, G. Scappucci, L. M. K. Vandersypen, \"Coherence Protection for Mobile Spin Qubits in Silicon\", arXiv:2602.09179 (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2602.09179: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "J. A. Krzywda",
+  "Y. Matsumoto",
+  "M. De Smet",
+  "L. Tryputen",
+  "S. L. de Snoo",
+  "S. V. Amitonov",
+  "E. van Nieuwenburg",
+  "G. Scappucci",
+  "L. M. K. Vandersypen"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "21b6cdbed2ecb3b5316e1529aabfd729b9e7425c311fc0bdbf959c7cd1fdab02",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2602/2602.09179v2.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

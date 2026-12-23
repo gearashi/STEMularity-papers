@@ -1,0 +1,20 @@
+{
+ "citation": "Jonas Köhler, Wei Li, Johannes Faber, Georg Rümpker, Nishtha Srivastava, \"Detecting Spatiotemporal b-Value Anomalies with a Progressive Deep Learning Architecture\", arXiv:2602.12408 (2026)",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2602.12408: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+ ],
+ "authors": [
+  "Jonas Köhler",
+  "Wei Li",
+  "Johannes Faber",
+  "Georg Rümpker",
+  "Nishtha Srivastava"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "7b79aac6d6f14d4781c720300f675f20660eeb1c24063437ffd2a8c80b83a548",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2602/2602.12408v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

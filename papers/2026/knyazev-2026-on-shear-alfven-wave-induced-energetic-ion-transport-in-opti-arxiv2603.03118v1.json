@@ -1,0 +1,22 @@
+{
+ "citation": "A. R. Knyazev, A. Lachmann, A. G. Goodman, A. S. Hyder, M. Czekanski, D. Spong, E. J. Paul, \"On shear Alfvén wave-induced energetic ion transport in optimized stellarators\", arXiv:2603.03118 (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2603.03118: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "A. R. Knyazev",
+  "A. Lachmann",
+  "A. G. Goodman",
+  "A. S. Hyder",
+  "M. Czekanski",
+  "D. Spong",
+  "E. J. Paul"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "9f74afddcce4f3cc28f8c2a64c9012b596ef7e43f0a453243e968e176003327d",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2603/2603.03118v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

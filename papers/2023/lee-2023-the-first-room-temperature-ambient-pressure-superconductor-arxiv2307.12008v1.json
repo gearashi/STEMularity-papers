@@ -1,0 +1,18 @@
+{
+ "citation": "Sukbae Lee, Ji-Hoon Kim, Young-Wan Kwon, \"The First Room-Temperature Ambient-Pressure Superconductor\", arXiv:2307.12008 (2023)",
+ "licence": "CC BY-NC-SA",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2307.12008: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+ ],
+ "authors": [
+  "Sukbae Lee",
+  "Ji-Hoon Kim",
+  "Young-Wan Kwon"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-SA) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "a4e612fe48b473e3fc981ce419f597c79e2b9673e0633330bd8e8f326d38355c",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2307/2307.12008v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

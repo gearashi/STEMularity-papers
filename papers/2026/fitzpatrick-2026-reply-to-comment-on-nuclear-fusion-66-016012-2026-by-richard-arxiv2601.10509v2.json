@@ -1,0 +1,16 @@
+{
+ "citation": "Richard Fitzpatrick, \"Reply to 'Comment on Nuclear Fusion 66, 016012 (2026) by Richard Fitzpatrick, A Simple Model of Current Ramp-Up and Ramp-Down in Tokamaks' by A.H. Boozer\", arXiv:2601.10509 (2026)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2601.10509: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Richard Fitzpatrick"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "ce479c3b6805f4c3aa43c49e72b5bf763358eadff60fd5a897d3df23f5e13de8",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2601/2601.10509v2.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

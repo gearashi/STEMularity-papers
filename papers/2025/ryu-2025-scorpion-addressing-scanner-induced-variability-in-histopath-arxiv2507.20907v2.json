@@ -1,0 +1,22 @@
+{
+ "citation": "Jeongun Ryu, Heon Song, Seungeun Lee, Soo Ick Cho, Jiwon Shin, Kyunghyun Paeng, Sérgio Pereira, \"SCORPION: Addressing Scanner-Induced Variability in Histopathology\", arXiv:2507.20907 (2025)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2507.20907: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Jeongun Ryu",
+  "Heon Song",
+  "Seungeun Lee",
+  "Soo Ick Cho",
+  "Jiwon Shin",
+  "Kyunghyun Paeng",
+  "Sérgio Pereira"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "eff5b67c77ff30cad4f11677120fdede8378160821fe1768679029bdd816aadf",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2507/2507.20907v2.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

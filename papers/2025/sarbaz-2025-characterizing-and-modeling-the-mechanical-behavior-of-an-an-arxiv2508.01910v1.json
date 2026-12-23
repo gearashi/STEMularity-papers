@@ -1,0 +1,23 @@
+{
+ "citation": "Sara Sarbaz, Zhi Xin Liu, Heidi Feigenbaum, Samaneh Bayati, Winston Wang, Jennifer Wade, Husain Mithaiwala, Matthew D. Green, \"Characterizing and modeling the mechanical behavior of an anion exchange membrane for carbon capture applications\", arXiv:2508.01910 (2025)",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2508.01910: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+ ],
+ "authors": [
+  "Sara Sarbaz",
+  "Zhi Xin Liu",
+  "Heidi Feigenbaum",
+  "Samaneh Bayati",
+  "Winston Wang",
+  "Jennifer Wade",
+  "Husain Mithaiwala",
+  "Matthew D. Green"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "88bf87843ddec07f8de3624b3a4b5894014c82d46069bd2ab7242c1748475d34",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2508/2508.01910v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

@@ -1,0 +1,19 @@
+{
+ "citation": "Rafael Orozco, Ali Siahkoohi, Mathias Louboutin, Felix J. Herrmann, \"ASPIRE: Iterative Amortized Posterior Inference for Bayesian Inverse Problems\", arXiv:2405.05398 (2024)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2405.05398: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Rafael Orozco",
+  "Ali Siahkoohi",
+  "Mathias Louboutin",
+  "Felix J. Herrmann"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "ea057809ff64caafd1ad96e58b0388a94f2e20983da11722af6fc7f04ff73345",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2405/2405.05398v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

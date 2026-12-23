@@ -1,0 +1,18 @@
+{
+ "citation": "Aymeric Fromherz, Jonathan Protzenko, \"Scylla: Translating an Applicative Subset of C to Safe Rust\", arXiv:2412.15042 (2024)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2412.15042: https://creativecommons.org/licenses/by/4.0/legalcode",
+  "licence named in the file: CC BY"
+ ],
+ "authors": [
+  "Aymeric Fromherz",
+  "Jonathan Protzenko"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "51842719d2886d1634c3497a9c58b5eb179f71f4063b535e1670b92144b778fa",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2412/2412.15042v2.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

@@ -1,0 +1,22 @@
+{
+ "citation": "Nenad Tomašev, Matija Franklin, Joel Z. Leibo, Julian Jacobs, William A. Cunningham, Iason Gabriel, Simon Osindero, \"Virtual Agent Economies\", arXiv:2509.10147 (2025)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2509.10147: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Nenad Tomašev",
+  "Matija Franklin",
+  "Joel Z. Leibo",
+  "Julian Jacobs",
+  "William A. Cunningham",
+  "Iason Gabriel",
+  "Simon Osindero"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "d5820ae1503e342cd1fa80bee14f7968fa3cf802769ca280653872c89014a464",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2509/2509.10147v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

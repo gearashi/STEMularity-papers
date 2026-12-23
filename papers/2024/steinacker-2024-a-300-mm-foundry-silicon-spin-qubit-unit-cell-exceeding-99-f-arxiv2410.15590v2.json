@@ -1,0 +1,42 @@
+{
+ "citation": "Paul Steinacker, Nard Dumoulin Stuyck, Wee Han Lim, Tuomo Tanttu, MengKe Feng, Andreas Nickl, Santiago Serrano et al., \"A 300 mm foundry silicon spin qubit unit cell exceeding 99 % fidelity in all operations\", arXiv:2410.15590 (2024)",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2410.15590: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+ ],
+ "authors": [
+  "Paul Steinacker",
+  "Nard Dumoulin Stuyck",
+  "Wee Han Lim",
+  "Tuomo Tanttu",
+  "MengKe Feng",
+  "Andreas Nickl",
+  "Santiago Serrano",
+  "Marco Candido",
+  "Jesus D. Cifuentes",
+  "Fay E. Hudson",
+  "Kok Wai Chan",
+  "Stefan Kubicek",
+  "Julien Jussot",
+  "Yann Canvel",
+  "Sofie Beyne",
+  "Yosuke Shimura",
+  "Roger Loo",
+  "Clement Godfrin",
+  "Bart Raes",
+  "Sylvain Baudot",
+  "Danny Wan",
+  "Arne Laucht",
+  "Chih Hwan Yang",
+  "Andre Saraiva",
+  "Christopher C. Escott",
+  "Kristiaan De Greve",
+  "Andrew S. Dzurak"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "0da12eeb2c1d3308ed61873f8a7ee6a2235dad36b11a9bdd9caf58ea525564ea",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2410/2410.15590v2.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

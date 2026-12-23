@@ -1,0 +1,41 @@
+{
+ "citation": "Thomas Kwa, Ben West, Joel Becker, Amy Deng, Katharyn Garcia, Max Hasin, Sami Jawhar, Megan Kinniment, Nate Rush, Sydney Von Arx et al., \"Measuring AI Ability to Complete Long Software Tasks\", arXiv:2503.14499 (2025)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2503.14499: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Thomas Kwa",
+  "Ben West",
+  "Joel Becker",
+  "Amy Deng",
+  "Katharyn Garcia",
+  "Max Hasin",
+  "Sami Jawhar",
+  "Megan Kinniment",
+  "Nate Rush",
+  "Sydney Von Arx",
+  "Ryan Bloom",
+  "Thomas Broadley",
+  "Haoxing Du",
+  "Brian Goodrich",
+  "Nikola Jurkovic",
+  "Luke Harold Miles",
+  "Seraphina Nix",
+  "Tao Lin",
+  "Chris Painter",
+  "Neev Parikh",
+  "David Rein",
+  "Lucas Jun Koba Sato",
+  "Hjalmar Wijk",
+  "Daniel M. Ziegler",
+  "Elizabeth Barnes",
+  "Lawrence Chan"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "29216eb3af4daa417666757a462ab7c7b5f8c18c188ee5a56e258b04116211f7",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2503/2503.14499v4.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

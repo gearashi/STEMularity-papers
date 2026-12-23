@@ -1,0 +1,18 @@
+{
+ "citation": "Huan Cai, Catherine Xu, Weiyu Xu, \"To AI or not to AI, to Buy Local or not to Buy Local: A Mathematical Theory of Real Price\", arXiv:2305.05134 (2023)",
+ "licence": "CC BY-NC-SA",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2305.05134: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+ ],
+ "authors": [
+  "Huan Cai",
+  "Catherine Xu",
+  "Weiyu Xu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-SA) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "98bee9a53d6236affe1a9b69d7b33125d860a8b1efd77489a77b9d6abe60da0b",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2305/2305.05134v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

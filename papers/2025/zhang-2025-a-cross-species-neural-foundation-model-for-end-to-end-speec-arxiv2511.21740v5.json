@@ -1,0 +1,27 @@
+{
+ "citation": "Yizi Zhang, Linyang He, Chaofei Fan, Tingkai Liu, Han Yu, Trung Le, Jingyuan Li, Scott Linderman, Lea Duncker, Francis R. Willett, Nima Mesgarani, Liam Paninski, \"A cross-species neural foundation model for end-to-end speech decoding\", arXiv:2511.21740 (2025)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2511.21740: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Yizi Zhang",
+  "Linyang He",
+  "Chaofei Fan",
+  "Tingkai Liu",
+  "Han Yu",
+  "Trung Le",
+  "Jingyuan Li",
+  "Scott Linderman",
+  "Lea Duncker",
+  "Francis R. Willett",
+  "Nima Mesgarani",
+  "Liam Paninski"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "81616a60e20f1bea8e15f17ed8e46f38f8149da8e76d2037eeb61a048ed11f2b",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2511/2511.21740v5.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

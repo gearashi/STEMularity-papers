@@ -1,0 +1,20 @@
+{
+ "citation": "Aidan Z. H. Yang, Yoshiki Takashima, Brandon Paulsen, Josiah Dodds, Daniel Kroening, \"VERT: Verified Equivalent Rust Transpilation with Large Language Models as Few-Shot Learners\", arXiv:2404.18852 (2024)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2404.18852: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Aidan Z. H. Yang",
+  "Yoshiki Takashima",
+  "Brandon Paulsen",
+  "Josiah Dodds",
+  "Daniel Kroening"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "eae2e6c81ed1e1b6d1c4e0bbe9a1872f66ec8436ce66da37f2e751f9d2aa4737",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2404/2404.18852v2.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

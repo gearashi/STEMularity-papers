@@ -1,0 +1,19 @@
+{
+ "citation": "Vikram Nitin, Rahul Krishna, Luiz Lemos do Valle, Baishakhi Ray, \"C2SaferRust: Transforming C Projects into Safer Rust with NeuroSymbolic Techniques\", arXiv:2501.14257 (2025)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2501.14257: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Vikram Nitin",
+  "Rahul Krishna",
+  "Luiz Lemos do Valle",
+  "Baishakhi Ray"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "caf25d2ac8ba3e476d537358b513e27e58db039c05488ac027e10cff545cb692",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2501/2501.14257v2.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}
