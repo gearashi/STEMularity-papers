@@ -1,0 +1,16 @@
+{
+ "citation": "Shi-Qiang Chen, \"Subset sums avoiding perfect powers\", arXiv:2612.28998 (Dec 2026, 18 or 21 Dec mailing)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.28998: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Shi-Qiang Chen"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "b2ba2e324a78f421aa5346716d8bb8cc304986723e061836c593bc2485e972c4",
+ "source_note": "https://arxiv.org/pdf/2612.28998",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

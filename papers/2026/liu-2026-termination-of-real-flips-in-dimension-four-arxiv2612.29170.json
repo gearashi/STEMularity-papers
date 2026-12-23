@@ -1,0 +1,16 @@
+{
+ "citation": "Jihao Liu, \"Termination of real flips in dimension four\", arXiv:2612.29170 (Dec 2026, 18 or 21 Dec mailing)",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.29170: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+ ],
+ "authors": [
+  "Jihao Liu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "c16327160830663da89dc58d72b7a291c9364044443c51bf2667819d106e4091",
+ "source_note": "https://arxiv.org/pdf/2612.29170",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

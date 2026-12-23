@@ -1,0 +1,19 @@
+{
+ "citation": "Jinzheng Li, Yuqi Li, Yidi Qi, Hao-Yu Sun, \"An exact solution to the three-dimensional Ising model: the arithmetic construction\", arXiv:2612.31314 (Dec 2026, 18 or 21 Dec mailing)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.31314: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Jinzheng Li",
+  "Yuqi Li",
+  "Yidi Qi",
+  "Hao-Yu Sun"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "1460c246e91e7baa666b03a828b882c09289611d07bf2aff37f487b144e5dec2",
+ "source_note": "https://arxiv.org/pdf/2612.31314",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

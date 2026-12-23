@@ -1,0 +1,18 @@
+{
+ "citation": "Dennis Gaitsgory, Vincent Lafforgue, Sam Raskin, \"The unramified Arthur-Ramanujan conjecture\", arXiv:2612.29494 (Dec 2026, 18 or 21 Dec mailing)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.29494: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Dennis Gaitsgory",
+  "Vincent Lafforgue",
+  "Sam Raskin"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "3b987765e3d804669f60025647c73d846f7c48bfd63d3246bcdda5eb6d6e94e2",
+ "source_note": "https://arxiv.org/pdf/2612.29494",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

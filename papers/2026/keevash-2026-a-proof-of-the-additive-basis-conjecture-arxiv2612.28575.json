@@ -1,0 +1,16 @@
+{
+ "citation": "Peter Keevash, \"A proof of the Additive Basis Conjecture\", arXiv:2612.28575 (Dec 2026, 18 or 21 Dec mailing)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.28575: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Peter Keevash"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "685278285c61f27ab90906bf180e56421982974d99a1edbd38da6430cf3ed560",
+ "source_note": "https://arxiv.org/pdf/2612.28575",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

@@ -1,0 +1,17 @@
+{
+ "citation": "Hehui Wu, Ningyuan Yang, \"Proof of the Weighted Permanent Conjecture\", arXiv:2612.29378 (Dec 2026, 18 or 21 Dec mailing)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.29378: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Hehui Wu",
+  "Ningyuan Yang"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "426b582ad483c64b2a453697426387e514c3e0aa01b5ce945fd72fc64c057b37",
+ "source_note": "https://arxiv.org/pdf/2612.29378",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

@@ -1,0 +1,16 @@
+{
+ "citation": "Zoltán Lóránt Nagy, \"Dense graphs of girth five\", arXiv:2612.27630 (Dec 2026, 18 or 21 Dec mailing)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.27630: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Zoltán Lóránt Nagy"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "15b8311ccb068219b00c9013a30964512d9816443b27deafb9a3002d0e7e0653",
+ "source_note": "https://arxiv.org/pdf/2612.27630",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}
