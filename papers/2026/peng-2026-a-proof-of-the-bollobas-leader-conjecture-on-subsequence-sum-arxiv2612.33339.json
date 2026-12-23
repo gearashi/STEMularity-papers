@@ -1,0 +1,18 @@
+{
+ "citation": "Jiangtao Peng, Guoqing Wang, Xiangneng Zeng, \"A proof of the Bollobás–Leader conjecture on subsequence sums\", arXiv:2612.33339 (22 Dec 2026 mailing)",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.33339: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Jiangtao Peng",
+  "Guoqing Wang",
+  "Xiangneng Zeng"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "cd0baf9919c311e0a9ce1c76e561e73b5eccc64d2cb5ecd238c4e71cdb1f93c8",
+ "source_note": "https://arxiv.org/pdf/2612.33339",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}
