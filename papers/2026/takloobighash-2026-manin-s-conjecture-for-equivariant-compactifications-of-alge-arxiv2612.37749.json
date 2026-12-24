@@ -1,0 +1,18 @@
+{
+ "citation": "Ramin Takloo-Bighash, Sho Tanimoto and Yuri Tschinkel, \"Manin's conjecture for equivariant compactifications of algebraic groups and homogeneous spaces\", arXiv:2612.37749, 2026",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.37749: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Ramin Takloo-Bighash",
+  "Sho Tanimoto",
+  "Yuri Tschinkel"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "a065af90ce2dde115545d57e4236c727739cc7a6c43778edf806f1ac49193c6a",
+ "source_note": "https://arxiv.org/pdf/2612.37749",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

@@ -1,0 +1,16 @@
+{
+ "citation": "Max Pitz, \"On well-quasi-ordering, self-minors and the number of minor types of countable graphs\", arXiv:2612.37394, 2026",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.37394: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+ ],
+ "authors": [
+  "Max Pitz"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "198648c540d7a47669313bdf82ef2e340bd4103f80eb33ac513c868e1b0fe13f",
+ "source_note": "https://arxiv.org/pdf/2612.37394",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

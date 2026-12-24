@@ -1,0 +1,16 @@
+{
+ "citation": "Yaqiao Li, \"EFX exists for four agents along a cycle or at most ten goods\", arXiv:2612.36871, 2026",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.36871: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Yaqiao Li"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "d310ed65ec492106f8cb72f24dc8a1710b49749146754669fb1e423f09b499cd",
+ "source_note": "https://arxiv.org/pdf/2612.36871",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

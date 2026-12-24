@@ -1,0 +1,16 @@
+{
+ "citation": "Zhong-Peng Zhou, \"The section conjecture for projective Fermat curves over the rational numbers\", arXiv:2612.37200, 2026",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.37200: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Zhong-Peng Zhou"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "e8f5483bdc03c7ff6b628711dbd5f654a1e4fa48255a622394d23df55727e2b9",
+ "source_note": "https://arxiv.org/pdf/2612.37200",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}

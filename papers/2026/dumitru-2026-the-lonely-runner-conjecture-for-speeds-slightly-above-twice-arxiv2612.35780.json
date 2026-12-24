@@ -1,0 +1,17 @@
+{
+ "citation": "Bogdan Dumitru and Mihai Nacu, \"The lonely runner conjecture for speeds slightly above twice the number of runners\", arXiv:2612.35780, 2026",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2612.35780: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Bogdan Dumitru",
+  "Mihai Nacu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "8835c339fbdb3d40cc450301652e0c98f17be1dc8385dfd2e6131bb0e6587d6d",
+ "source_note": "https://arxiv.org/pdf/2612.35780",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-23",
+ "sanitized": false
+}
