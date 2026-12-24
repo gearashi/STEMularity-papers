@@ -1,0 +1,21 @@
+{
+ "citation": "Kai Ruan, Xuan Wang, Jixiang Hong, Peng Wang, Yang Liu and Hao Sun, \"Evaluating LLMs' Divergent Thinking Capabilities for Scientific Idea Generation with Minimal Context\", arXiv:2412.17596, 2024 (first version: \"LiveIdeaBench\")",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2412.17596: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Kai Ruan",
+  "Xuan Wang",
+  "Jixiang Hong",
+  "Peng Wang",
+  "Yang Liu",
+  "Hao Sun"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "4bcfaa9dd80cf3f007dd2b3b2c248e855d96322f565b82c5a1267ad9b0e4876d",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2412/2412.17596v4.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

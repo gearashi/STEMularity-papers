@@ -1,0 +1,26 @@
+{
+ "citation": "Seth Karten, Alex L. Zhang, Kevin Thomas, Sebastian Müller, Elie Bakouch, Daniel Auras et al., \"Prime Agent: A Self-Improving RLM Harness\", arXiv:2608.23552, 2026",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2608.23552: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Seth Karten",
+  "Alex L. Zhang",
+  "Kevin Thomas",
+  "Sebastian Müller",
+  "Elie Bakouch",
+  "Daniel Auras",
+  "Mika Senghaas",
+  "Fares Obeid",
+  "Konstantin Dunas",
+  "Johannes Hagemann",
+  "Sami Jaghouar"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "973323f2d3d85f3ec9b21709248b65ba236cf527cd5cc9ff556909104a5fd370",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2608/2608.23552v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

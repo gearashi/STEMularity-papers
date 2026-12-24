@@ -1,0 +1,17 @@
+{
+ "citation": "Wes Gurnee and Max Tegmark, \"Language Models Represent Space and Time\", arXiv:2310.02207, 2023",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2310.02207: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Wes Gurnee",
+  "Max Tegmark"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "fc1668465330b8d5d0180aea4222f8e7394e01906e990fca13891762abadfccf",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2310/2310.02207v3.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

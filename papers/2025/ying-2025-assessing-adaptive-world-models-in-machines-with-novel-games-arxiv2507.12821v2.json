@@ -1,0 +1,29 @@
+{
+ "citation": "Lance Ying, Katherine M. Collins, Prafull Sharma, Cédric Colas, Kaiya Ivy Zhao, Adrian Weller et al., \"Assessing Adaptive World Models in Machines with Novel Games\", arXiv:2507.12821, 2025",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2507.12821: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Lance Ying",
+  "Katherine M. Collins",
+  "Prafull Sharma",
+  "Cédric Colas",
+  "Kaiya Ivy Zhao",
+  "Adrian Weller",
+  "Zenna Tavares",
+  "Phillip Isola",
+  "Samuel J. Gershman",
+  "Jacob D. Andreas",
+  "Thomas L. Griffiths",
+  "François Chollet",
+  "Kelsey R. Allen",
+  "Joshua B. Tenenbaum"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "3ef14f9cb618b66056864d7317062da222eea34d08c0000a0ec0774c4291a79d",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2507/2507.12821v2.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

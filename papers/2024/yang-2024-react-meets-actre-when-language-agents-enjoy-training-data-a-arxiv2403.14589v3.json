@@ -1,0 +1,21 @@
+{
+ "citation": "Zonghan Yang, Peng Li, Ming Yan, Ji Zhang, Fei Huang and Yang Liu, \"ReAct Meets ActRe: When Language Agents Enjoy Training Data Autonomy\", arXiv:2403.14589, 2024 (first version: \"Autonomous Annotations of Agent Trajectories for Contrastive Self-Training\")",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2403.14589: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Zonghan Yang",
+  "Peng Li",
+  "Ming Yan",
+  "Ji Zhang",
+  "Fei Huang",
+  "Yang Liu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "ab45b45d30224d1d9af9d52641bd709f138cc03896ff667f716a3ea34335722a",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2403/2403.14589v3.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

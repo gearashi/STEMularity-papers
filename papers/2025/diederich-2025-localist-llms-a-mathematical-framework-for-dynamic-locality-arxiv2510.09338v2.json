@@ -1,0 +1,16 @@
+{
+ "citation": "Joachim Diederich, \"Localist LLMs: A Mathematical Framework for Dynamic Locality Control\", arXiv:2510.09338, 2025.",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2510.09338: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Joachim Diederich"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "6d692f53cdcb384f8f655e5e0c7cd4a613556b29ae298d14b92661896e90e996",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2510/2510.09338v2.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

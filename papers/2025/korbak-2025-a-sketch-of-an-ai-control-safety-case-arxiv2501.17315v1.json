@@ -1,0 +1,20 @@
+{
+ "citation": "Tomek Korbak, Joshua Clymer, Benjamin Hilton, Buck Shlegeris and Geoffrey Irving, \"A sketch of an AI control safety case\", arXiv:2501.17315, 2025",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2501.17315: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Tomek Korbak",
+  "Joshua Clymer",
+  "Benjamin Hilton",
+  "Buck Shlegeris",
+  "Geoffrey Irving"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "8f440420d3acef0ce3c47c3b6bc46dccd94271fadc89f1af9c1d1df272928400",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2501/2501.17315v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

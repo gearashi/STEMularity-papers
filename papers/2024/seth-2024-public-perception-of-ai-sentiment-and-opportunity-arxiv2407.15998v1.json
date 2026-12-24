@@ -1,0 +1,16 @@
+{
+ "citation": "Jayshree Seth, \"Public Perception of AI: Sentiment and Opportunity\", arXiv:2407.15998, 2024",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2407.15998: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Jayshree Seth"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "a27218e7028f7331608a8a44c58310ad7df3a01cb4c8c80e589a140ebc0983ab",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2407/2407.15998v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

@@ -1,0 +1,19 @@
+{
+ "citation": "Rachel Freedman, Justin Svegliato, Kyle Wray and Stuart Russell, \"Active Teacher Selection for Reward Learning\", arXiv:2310.15288, 2023 (first version: \"Active Teacher Selection for Reinforcement Learning from Human Feedback\")",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2310.15288: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Rachel Freedman",
+  "Justin Svegliato",
+  "Kyle Wray",
+  "Stuart Russell"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "bcfc8ca16dab94eefb98be0216e09338e9a003c6d10617f96d66ac31066dc328",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2310/2310.15288v3.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

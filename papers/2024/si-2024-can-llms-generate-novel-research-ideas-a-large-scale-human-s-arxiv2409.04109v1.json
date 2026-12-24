@@ -1,0 +1,18 @@
+{
+ "citation": "Chenglei Si, Diyi Yang and Tatsunori Hashimoto, \"Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers\", arXiv:2409.04109, 2024.",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2409.04109: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Chenglei Si",
+  "Diyi Yang",
+  "Tatsunori Hashimoto"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "fc1d14afd403c19bebb1c8ede9e74ed9aa3de0ee3a1f8656a6dcd6c7da90f79c",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2409/2409.04109v1.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

@@ -1,0 +1,17 @@
+{
+ "citation": "Ege Erdil and Tamay Besiroglu, \"Algorithmic progress in computer vision\", arXiv:2212.05153, 2022",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2212.05153: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Ege Erdil",
+  "Tamay Besiroglu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "53d207d83229e2bfa53709096723859169d9ed2869a82793f60af8364f2aad9a",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2212/2212.05153v4.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

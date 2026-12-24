@@ -1,0 +1,18 @@
+{
+ "citation": "Hao Tang, Darren Key and Kevin Ellis, \"WorldCoder, a Model-Based LLM Agent: Building World Models by Writing Code and Interacting with the Environment\", arXiv:2402.12275, 2024",
+ "licence": "CC BY-NC-SA",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2402.12275: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+ ],
+ "authors": [
+  "Hao Tang",
+  "Darren Key",
+  "Kevin Ellis"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-SA) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "55c47b1df146967ecab1933518783059885b693460d3ebbc7554aaec0eeb101f",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2402/2402.12275v3.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

@@ -1,0 +1,22 @@
+{
+ "citation": "Katja Grace, Harlan Stewart, Julia Fabienne Sandkühler, Stephen Thomas, Ben Weinstein-Raun, Jan Brauner and Richard C. Korzekwa, \"Thousands of AI Authors on the Future of AI\", arXiv:2401.02843, 2024",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2401.02843: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Katja Grace",
+  "Harlan Stewart",
+  "Julia Fabienne Sandkühler",
+  "Stephen Thomas",
+  "Ben Weinstein-Raun",
+  "Jan Brauner",
+  "Richard C. Korzekwa"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "8a440d9f5c24e3627b2887c4b654f8b98253706a92e8e4ece266f8c2fe9903a7",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2401/2401.02843v3.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

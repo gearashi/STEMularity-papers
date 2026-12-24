@@ -1,0 +1,20 @@
+{
+ "citation": "Miguel Beneitez, Andres Cremades, Federica Tonti, Luca Guastoni and Ricardo Vinuesa, \"Improving turbulence control through explainable deep learning\", arXiv:2504.02354, 2025",
+ "licence": "CC BY",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2504.02354: https://creativecommons.org/licenses/by/4.0/legalcode"
+ ],
+ "authors": [
+  "Miguel Beneitez",
+  "Andres Cremades",
+  "Federica Tonti",
+  "Luca Guastoni",
+  "Ricardo Vinuesa"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY) and its authors' attribution; the repository's CC BY 4.0 does not cover it.",
+ "sha256": "f29f8748e0419d082bdc3e492eee56a0a1d504177a93af6a430a25d4a2809b57",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2504/2504.02354v4.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}

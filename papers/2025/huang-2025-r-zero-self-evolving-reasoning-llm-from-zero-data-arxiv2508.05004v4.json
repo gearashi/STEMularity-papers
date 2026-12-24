@@ -1,0 +1,24 @@
+{
+ "citation": "Chengsong Huang, Wenhao Yu, Xiaoyang Wang, Hongming Zhang, Zongxia Li, Ruosen Li, Jiaxin Huang, Haitao Mi and Dong Yu, \"R-Zero: Self-Evolving Reasoning LLM from Zero Data\", arXiv:2508.05004, 2025",
+ "licence": "CC BY-NC-ND",
+ "licence_evidence": [
+  "DataCite 10.48550/arXiv.2508.05004: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
+ ],
+ "authors": [
+  "Chengsong Huang",
+  "Wenhao Yu",
+  "Xiaoyang Wang",
+  "Hongming Zhang",
+  "Zongxia Li",
+  "Ruosen Li",
+  "Jiaxin Huang",
+  "Haitao Mi",
+  "Dong Yu"
+ ],
+ "licence_note": "This file keeps its own licence (CC BY-NC-ND) and its authors' attribution; the repository's CC BY 4.0 does not cover it. It is stored unchanged, byte for byte.",
+ "sha256": "5e577e627e4d6501544955922257313ca2cd94fbc3c7715cfa0dd200cfe9d139",
+ "source_note": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2508/2508.05004v4.pdf",
+ "sent_by": "fetched automatically",
+ "added": "2026-12-24",
+ "sanitized": false
+}
